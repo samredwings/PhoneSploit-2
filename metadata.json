@@ -1,0 +1,6 @@
+{
+  "name": "AI Task Planner",
+  "description": "An offline-first modern productivity task planner with native local Room database and smart, personalized Gemini AI breakdowns, categorization, and motivation insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
